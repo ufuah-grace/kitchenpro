@@ -17,6 +17,7 @@ body {
 font-family: 'Inter', sans-serif;
 background: #fff;
 color: var(--text-dark);
+margin-top: 80px;
 }
 
 
@@ -27,6 +28,14 @@ align-items: center;
 padding: 18px 60px;
 border-bottom: 1px solid #eee;
 gap: 20px;
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+width: 100%;
+box-sizing: border-box;
+z-index: 1000;
+background-color: white;
 }
 
 
